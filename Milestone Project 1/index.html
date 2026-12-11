@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f5ef">
+  <meta name="description" content="Three days of ideas, music, art and friendly competition at Nova Fest, Riverton College's annual student festival.">
+  <title>Nova Fest 2027 — Riverton College</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Nova Fest home">
+      <span class="brand-mark" aria-hidden="true">N<span>✳</span></span>
+      <span class="brand-name">NOVA <small>FEST '27</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="#events">Events</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Visit us</a>
+      <button class="button button-dark nav-register" type="button" data-open-registration>Get your pass <span aria-hidden="true">↗</span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> RIVERTON COLLEGE PRESENTS <span class="eyebrow-year">· 2027</span></p>
+        <h1>Make room<br>for the <span>unexpected.</span></h1>
+        <p class="hero-intro">Three days to try something new, meet your people, and see what happens when campus comes alive.</p>
+        <div class="hero-actions">
+          <button class="button button-dark" type="button" data-open-registration>Find your event <span aria-hidden="true">↗</span></button>
+          <a class="text-link" href="#events">Explore the lineup <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-details">
+          <div><span class="detail-label">WHEN</span><strong>22 — 24 MAY, 2027</strong></div>
+          <span class="detail-divider" aria-hidden="true"></span>
+          <div><span class="detail-label">WHERE</span><strong>RIVERTON COLLEGE</strong></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="A colorful crowd celebrating at an outdoor music festival" role="img">
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="hero-sticker"><span>3 DAYS</span><strong>ONE<br>BIG IDEA</strong><span>✳ RIVERTON ✳</span></div>
+        <div class="hero-image-credit">GOOD THINGS HAPPEN TOGETHER <span>✳</span></div>
+      </div>
+      <div class="countdown-bar">
+        <p><span class="live-dot"></span> THE COUNTDOWN IS ON</p>
+        <div class="countdown" aria-label="Time until Nova Fest begins">
+          <div><strong id="count-days">---</strong><span>DAYS</span></div><i>:</i>
+          <div><strong id="count-hours">--</strong><span>HRS</span></div><i>:</i>
+          <div><strong id="count-minutes">--</strong><span>MIN</span></div><i>:</i>
+          <div><strong id="count-seconds">--</strong><span>SEC</span></div>
+        </div>
+        <a href="#schedule">See what's on <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="announcement" aria-label="Festival announcement">
+      <div class="announcement-track">
+        <span>GOOD PEOPLE. BIG IDEAS.</span><b>✳</b><span>YOUR CAMPUS, TURNED ALL THE WAY UP.</span><b>✳</b><span>THREE DAYS. ZERO BORING BITS.</span><b>✳</b><span>GOOD PEOPLE. BIG IDEAS.</span><b>✳</b>
+      </div>
+    </section>
+
+    <section class="events-section section-wrap section-pad" id="events">
+      <div class="section-heading">
+        <div><p class="eyebrow">PICK YOUR KIND OF ADVENTURE</p><h2>Find your <span>thing.</span></h2></div>
+        <p class="section-intro">Big stage energy or tiny-workshop focus. There’s a little something for every version of you.</p>
+      </div>
+      <div class="event-toolbar">
+        <div class="filter-list" role="group" aria-label="Filter events by category">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All events <span>06</span></button>
+          <button class="filter-button" type="button" data-filter="music" aria-pressed="false">Music</button>
+          <button class="filter-button" type="button" data-filter="creative" aria-pressed="false">Creative</button>
+          <button class="filter-button" type="button" data-filter="tech" aria-pressed="false">Tech</button>
+          <button class="filter-button" type="button" data-filter="games" aria-pressed="false">Games</button>
+        </div>
+        <span class="event-count" id="event-count" aria-live="polite">6 events to explore</span>
+      </div>
+      <div class="event-grid">
+        <article class="event-card event-card-featured" data-category="music">
+          <div class="event-image event-image-music" role="img" aria-label="Musicians performing under colorful stage lights"><span class="event-tag">MUSIC</span><span class="event-number">01</span></div>
+          <div class="event-content"><div class="event-meta"><span>FRI · 7:00 PM</span><span>MAIN QUAD</span></div><h3>Afterglow Live</h3><p>Local bands, loud guitars, and the kind of chorus you’ll still be singing Monday.</p><button class="event-link" type="button" data-event="Afterglow Live">Save me a spot <span>↗</span></button></div>
+        </article>
+        <article class="event-card" data-category="creative">
+          <div class="event-image event-image-art" role="img" aria-label="A colorful printmaking and art workshop"><span class="event-tag">CREATIVE</span><span class="event-number">02</span></div>
+          <div class="event-content"><div class="event-meta"><span>SAT · 10:30 AM</span><span>ARTS STUDIO</span></div><h3>Make a Mess</h3><p>Print, paint, collage. No experience, no rules, no need to be precious.</p><button class="event-link" type="button" data-event="Make a Mess">Save me a spot <span>↗</span></button></div>
+        </article>
+        <article class="event-card" data-category="tech">
+          <div class="event-image event-image-tech" role="img" aria-label="Students collaborating on a creative technology project"><span class="event-tag">TECH</span><span class="event-number">03</span></div>
+          <div class="event-content"><div class="event-meta"><span>SAT · 1:00 PM</span><span>INNOVATION LAB</span></div><h3>Build It Better</h3><p>A friendly, beginner-welcome hack sprint for ideas that could make campus better.</p><button class="event-link" type="button" data-event="Build It Better">Save me a spot <span>↗</span></button></div>
+        </article>
+        <article class="event-card" data-category="games">
+          <div class="event-image event-image-games" role="img" aria-label="A lively outdoor game with students cheering"><span class="event-tag">GAMES</span><span class="event-number">04</span></div>
+          <div class="event-content"><div class="event-meta"><span>SAT · 3:30 PM</span><span>EAST GREEN</span></div><h3>Campus Chaos</h3><p>Big teams, silly challenges, and absolutely no athletic ability required.</p><button class="event-link" type="button" data-event="Campus Chaos">Save me a spot <span>↗</span></button></div>
+        </article>
+        <article class="event-card" data-category="creative">
+          <div class="event-image event-image-photo" role="img" aria-label="An analog camera and printed photographs"><span class="event-tag">CREATIVE</span><span class="event-number">05</span></div>
+          <div class="event-content"><div class="event-meta"><span>SUN · 11:00 AM</span><span>MEDIA ROOM</span></div><h3>One-Roll Stories</h3><p>Borrow a film camera, roam the grounds, and tell your weekend in 36 frames.</p><button class="event-link" type="button" data-event="One-Roll Stories">Save me a spot <span>↗</span></button></div>
+        </article>
+        <article class="event-card" data-category="music">
+          <div class="event-image event-image-dance" role="img" aria-label="A dance floor filled with festival lights"><span class="event-tag">MUSIC</span><span class="event-number">06</span></div>
+          <div class="event-content"><div class="event-meta"><span>SUN · 6:00 PM</span><span>STUDENT LAWN</span></div><h3>Golden Hour Social</h3><p>One last sunset, a very good playlist, and all your new festival friends.</p><button class="event-link" type="button" data-event="Golden Hour Social">Save me a spot <span>↗</span></button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="schedule-section" id="schedule">
+      <div class="section-wrap section-pad">
+        <div class="section-heading schedule-heading">
+          <div><p class="eyebrow">THREE DAYS, FULL OF POSSIBILITIES</p><h2>The good stuff,<br><span>on the clock.</span></h2></div>
+          <p class="section-intro">A little structure, lots of room to wander. All times are local and the best moments might not be on the schedule.</p>
+        </div>
+        <div class="schedule-tabs" role="tablist" aria-label="Choose a festival day">
+          <button class="day-tab is-active" type="button" role="tab" id="day-friday" aria-selected="true" aria-controls="schedule-friday" data-day="friday"><span>DAY 01</span>Friday, 22 May</button>
+          <button class="day-tab" type="button" role="tab" id="day-saturday" aria-selected="false" aria-controls="schedule-saturday" data-day="saturday" tabindex="-1"><span>DAY 02</span>Saturday, 23 May</button>
+          <button class="day-tab" type="button" role="tab" id="day-sunday" aria-selected="false" aria-controls="schedule-sunday" data-day="sunday" tabindex="-1"><span>DAY 03</span>Sunday, 24 May</button>
+        </div>
+        <div class="schedule-panel" id="schedule-friday" role="tabpanel" aria-labelledby="day-friday" data-panel="friday">
+          <div class="schedule-item"><time>4:00 PM</time><span class="schedule-dot"></span><div><h3>Doors open &amp; welcome</h3><p>Main Quad · Pick up your festival wristband</p></div><span class="schedule-type">ALL WELCOME</span></div>
+          <div class="schedule-item"><time>5:30 PM</time><span class="schedule-dot"></span><div><h3>Society pop-up market</h3><p>Library Walk · Meet the people behind the clubs</p></div><span class="schedule-type">DROP IN</span></div>
+          <div class="schedule-item"><time>7:00 PM</time><span class="schedule-dot"></span><div><h3>Afterglow Live</h3><p>Main Quad · Three bands, one very good night</p></div><span class="schedule-type">MUSIC</span></div>
+        </div>
+        <div class="schedule-panel" id="schedule-saturday" role="tabpanel" aria-labelledby="day-saturday" data-panel="saturday" hidden>
+          <div class="schedule-item"><time>10:30 AM</time><span class="schedule-dot"></span><div><h3>Make a Mess</h3><p>Arts Studio · Make something you didn’t plan</p></div><span class="schedule-type">CREATIVE</span></div>
+          <div class="schedule-item"><time>1:00 PM</time><span class="schedule-dot"></span><div><h3>Build It Better</h3><p>Innovation Lab · Bring an idea, leave with a prototype</p></div><span class="schedule-type">TECH</span></div>
+          <div class="schedule-item"><time>3:30 PM</time><span class="schedule-dot"></span><div><h3>Campus Chaos</h3><p>East Green · Gather your team and get gloriously silly</p></div><span class="schedule-type">GAMES</span></div>
+        </div>
+        <div class="schedule-panel" id="schedule-sunday" role="tabpanel" aria-labelledby="day-sunday" data-panel="sunday" hidden>
+          <div class="schedule-item"><time>11:00 AM</time><span class="schedule-dot"></span><div><h3>One-Roll Stories</h3><p>Media Room · Cameras provided, stories are yours</p></div><span class="schedule-type">CREATIVE</span></div>
+          <div class="schedule-item"><time>2:00 PM</time><span class="schedule-dot"></span><div><h3>Picnic &amp; open mic</h3><p>Student Lawn · Bring a blanket or a two-minute song</p></div><span class="schedule-type">DROP IN</span></div>
+          <div class="schedule-item"><time>6:00 PM</time><span class="schedule-dot"></span><div><h3>Golden Hour Social</h3><p>Student Lawn · One last sunset together</p></div><span class="schedule-type">MUSIC</span></div>
+        </div>
+        <p class="schedule-note">Plans can change. Check the noticeboard at the main entrance for festival-day updates.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section section-wrap section-pad" id="gallery">
+      <div class="section-heading">
+        <div><p class="eyebrow">A LITTLE PREVIEW OF THE FEELING</p><h2>Good days, <span>great company.</span></h2></div>
+        <a class="text-link gallery-link" href="#contact">Come make some memories <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-photo gallery-photo-one" role="img" aria-label="Friends dancing together at an outdoor festival"><figcaption>01 / FIND YOUR PEOPLE</figcaption></figure>
+        <figure class="gallery-photo gallery-photo-two" role="img" aria-label="A sunny creative workshop with colorful art supplies"><figcaption>02 / GET YOUR HANDS DIRTY</figcaption></figure>
+        <figure class="gallery-photo gallery-photo-three" role="img" aria-label="A music stage glowing at sunset"><figcaption>03 / STAY FOR ONE MORE SONG</figcaption></figure>
+        <div class="gallery-note"><span>✳</span><p>Show up curious.<br>Leave with a story.</p><small>THAT'S THE NOVA THING.</small></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-layout">
+        <div class="contact-copy"><p class="eyebrow">YOUR NEXT GOOD WEEKEND STARTS HERE</p><h2>See you<br><span>out there.</span></h2><p>Bring your friends, your flatmates, or just yourself. There’s a place for you at Nova.</p><a class="contact-email" href="mailto:novafest@riverton.edu">novafest@riverton.edu <span>↗</span></a></div>
+        <form class="contact-form" id="contact-form">
+          <p class="form-kicker">GOT A QUESTION?</p>
+          <h3>Drop us a note.</h3>
+          <label for="contact-name">Your name</label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="How should we say hello?" required>
+          <label for="contact-email">Email address</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@somewhere.com" required>
+          <label for="contact-message">What's on your mind?</label>
+          <textarea id="contact-message" name="message" rows="3" placeholder="Ask us anything..." required></textarea>
+          <button class="button button-lime" type="submit">Send your message <span aria-hidden="true">↗</span></button>
+          <p class="form-feedback" id="contact-feedback" role="status" aria-live="polite"></p>
+          <p class="form-note">Student organizers usually reply within two campus days.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">N<span>✳</span></span><span class="brand-name">NOVA <small>FEST '27</small></span></a>
+    <p>Made with curiosity at Riverton College.</p>
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+    <span class="footer-year">© 2027 NOVA FEST</span>
+  </footer>
+
+  <dialog class="registration-dialog" id="registration-dialog" aria-labelledby="registration-title">
+    <div class="dialog-top"><span class="brand-mark" aria-hidden="true">N<span>✳</span></span><button class="dialog-close" type="button" aria-label="Close registration form">×</button></div>
+    <div class="registration-content" id="registration-content">
+      <p class="eyebrow">YOU'RE ONE STEP AWAY</p>
+      <h2 id="registration-title">Save your<br><span>spot.</span></h2>
+      <p class="dialog-intro">Pick an event, leave us your details, and we’ll keep your place warm.</p>
+      <form id="registration-form">
+        <label for="registration-name">Your name</label>
+        <input id="registration-name" name="name" type="text" autocomplete="name" placeholder="First and last name" required>
+        <label for="registration-email">College email</label>
+        <input id="registration-email" name="email" type="email" autocomplete="email" placeholder="you@college.edu" required>
+        <label for="registration-event">Choose an event</label>
+        <select id="registration-event" name="event" required>
+          <option value="">Pick your first stop</option>
+          <option>Afterglow Live</option><option>Make a Mess</option><option>Build It Better</option><option>Campus Chaos</option><option>One-Roll Stories</option><option>Golden Hour Social</option>
+        </select>
+        <button class="button button-dark dialog-submit" type="submit">Count me in <span aria-hidden="true">↗</span></button>
+        <p class="form-note">Free for Riverton students. Your details stay on this device in this demo.</p>
+      </form>
+    </div>
+    <div class="registration-success" id="registration-success" role="status" hidden>
+      <span class="success-sparkle">✳</span><p class="eyebrow">YOU'RE ON THE LIST</p><h2>See you<br><span>there.</span></h2><p id="registration-confirmation"></p><button class="button button-dark" type="button" data-close-registration>Back to the festival <span aria-hidden="true">↗</span></button>
+    </div>
+  </dialog>
+</body>
+</html>
